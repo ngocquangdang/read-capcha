@@ -1,0 +1,5 @@
+{
+  "name": "AI CAPTCHA Solver",
+  "description": "An application that uses the Gemini API to read the text from a CAPTCHA image provided via a URL. This tool is intended for educational and accessibility purposes.",
+  "requestFramePermissions": []
+}

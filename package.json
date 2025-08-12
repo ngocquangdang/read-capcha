@@ -1,0 +1,25 @@
+{
+  "name": "ai-captcha-solver-vercel",
+  "version": "1.0.0",
+  "description": "AI CAPTCHA Solver with a Vercel Serverless Function backend.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "react",
+    "vercel",
+    "gemini",
+    "captcha"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@google/genai": "^1.13.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "typescript": "^5.5.3"
+  }
+}
